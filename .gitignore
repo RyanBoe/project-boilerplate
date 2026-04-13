@@ -1,0 +1,15 @@
+# Ignore large dataset extensions
+*.csv
+*.tsv
+*.h5ad
+*.loom
+*.tiff
+
+# Ignore operating system junk files
+.DS_Store
+Thumbs.db
+
+# Ignore Python/R environment files
+__pycache__/
+.ipynb_checkpoints/
+.Rhistory
